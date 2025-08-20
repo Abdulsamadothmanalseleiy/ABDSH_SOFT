@@ -1,0 +1,74 @@
+/* تنسيقات زر التمرير لأعلى */
+#scroll-to-top {
+    position: fixed;
+    bottom: 30px;
+    left: 30px;
+    width: 50px;
+    height: 50px;
+    background: var(--gradient-primary);
+    color: var(--white_color);
+    border: none;
+    border-radius: 50%;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 99;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(20px);
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(37, 99, 235, 0.3);
+}
+
+#scroll-to-top.visible {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+#scroll-to-top:hover {
+    background: var(--gradient-secondary);
+    box-shadow: 0 6px 20px rgba(244, 63, 94, 0.4);
+    transform: translateY(-5px);
+}
+
+/* تحسينات عامة للموقع */
+body {
+    overflow-x: hidden;
+}
+
+/* تحسين تجربة المستخدم عند التمرير */
+html {
+    scroll-padding-top: 80px; /* لضمان عدم اختفاء العناصر تحت الهيدر عند التمرير */
+}
+
+/* تحسين مظهر التحديد */
+::selection {
+    background-color: var(--main_color);
+    color: var(--white_color);
+}
+
+/* تحسين مظهر الروابط */
+a {
+    color: var(--main_color);
+    transition: var(--transition);
+}
+
+a:hover {
+    color: var(--secondary_color);
+}
+
+/* تحسين مظهر الأزرار */
+button, .btn {
+    font-family: "Tajawal", sans-serif;
+    font-weight: 500;
+}
+
+/* تحسين مظهر الصور */
+img {
+    max-width: 100%;
+    height: auto;
+    object-fit: cover;
+}

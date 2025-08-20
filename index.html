@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <!-- إعدادات الصفحة -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ABDSH_SOFT - خدمات تصميم وتطوير مواقع الويب الاحترافية">
+    <meta name="keywords" content="تصميم مواقع, تطوير ويب, برمجة تطبيقات,  ABDSH_SOFT">
+    <meta name="author" content="عبدالصمد الصلوي">
+    <title>ABDSH_SOFT | خدمات تصميم وتطوير الويب</title>
+
+    <!-- أيقونة الموقع -->
+    <link rel="icon" href="img/logo_icon.png">
+    <link rel="apple-touch-icon" href="img/logo_icon.png">
+
+    <!-- ربط ملفات التنسيق -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/about-section.css">
+    <link rel="stylesheet" href="css/scroll-button.css">
+    <!-- أيقونات Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!-- خط Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- شاشة التحميل -->
+    <div class="preloader">
+        <div class="loader">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+    
+    <!-- زر التمرير لأعلى -->
+    <button id="scroll-to-top" aria-label="التمرير لأعلى">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- خلفية خطوط متحركة للتصميم -->
+    <div class="bg-lines">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <!-- رأس الصفحة -->
+    <header>
+        <nav class="container">
+            <!-- شعار الموقع -->
+            <a href="#" class="logo"><img src="img/logo1.png" alt="شعار الموقع"></a>
+
+            <!-- روابط القائمة -->
+            <div class="links" id="links">
+                <!-- زر إغلاق القائمة في الجوال -->
+                <span class="close_menu" onclick="Open_colose_Menu()"><i class="fa-solid fa-xmark"></i></span>
+                
+                <a href="#" class="logo"><img src="img/logo.png" alt="شعار الموقع"></a>
+                <a class="active" href="#">الرئيسية</a>
+                <a href="#about">عني</a>
+                <a href="#services">الخدمات</a>
+                <a href="#projects">المشاريع</a>
+                <a href="#contact">اتصل بي</a>
+            </div>
+
+            <!-- أيقونات التواصل الاجتماعي -->
+            <div class="icons">
+                <a href="https://www.facebook.com/abdul.samad.othman.al.selwiy"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="https://x.com/Abdulsamad27664?t=v7QDV0q50z2Xqw_19NAySw&s=09"><i class="fa-brands fa-twitter"></i></a>
+                <a href="https://www.instagram.com/alseleiy?igsh=MTFubHdtcmZ0bmp2cg=="><i class="fa-brands fa-instagram"></i></a>
+                <!-- زر فتح القائمة في الجوال -->
+                <span class="icon_menu" onclick="Open_colose_Menu()"><i class="fa-solid fa-bars"></i></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- قسم البطل (Hero Section) -->
+    <div class="hero">
+        <div class="container">
+            <div class="div_Text">
+                <h4>مرحباً، أنا</h4>
+                <h2><span>عبدالصمدالصلوي.</span></h2>
+                <h4>مصمم مواقع ويب</h4>
+                <p>أنا مصمم ومطور مواقع ويب محترف، أقوم بإنشاء حلول رقمية مبتكرة تلبي احتياجات العملاء وتواكب أحدث trends التصميم.</p>
+
+                <!-- أزرار التفاعل -->
+                <div class="btns">
+                    <a href="#contact" class="btn">وظفني</a>
+                    <a href="img/Abdulsamed CV.pdf" class="btn_no_bg">تحميل السيرة الذاتية</a>
+                </div>
+            </div>
+
+            <!-- صورة شخصية وخلفية -->
+            <div class="div_img">
+                <img class="person" src="img/home1.png" alt="صورة شخصية">
+                <img class="bg_img" src="img/bg_img_home.png" alt="خلفية">
+            </div>
+        </div>
+    </div>
+
+    <!-- قسم عني -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-header">
+                    <h5 class="section-subtitle">عني</h5>
+                    <h2 class="section-title">من أنا <span class="highlight">وماذا أقدم</span></h2>
+                </div>
+                
+                <div class="about-description">
+                    <p class="lead-text">أنا مطور ومصمم ويب محترف مع خبرة في إنشاء تجارب رقمية استثنائية. أسعى دائماً لتقديم حلول إبداعية تلبي احتياجات العملاء وتتجاوز توقعاتهم.</p>
+                    
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <div class="stat-icon"><i class="fa-solid fa-code"></i></div>
+                            <div class="stat-info">
+                                <h4>تطوير الويب</h4>
+                                <p>تطوير مواقع تفاعلية باستخدام أحدث التقنيات</p>
+                            </div>
+                        </div>
+                        
+                        <div class="stat-item">
+                            <div class="stat-icon"><i class="fa-solid fa-palette"></i></div>
+                            <div class="stat-info">
+                                <h4>تصميم واجهات المستخدم</h4>
+                                <p>تصميم واجهات سهلة الاستخدام وجذابة بصرياً</p>
+                            </div>
+                        </div>
+                        
+                        <div class="stat-item">
+                            <div class="stat-icon"><i class="fa-solid fa-bullhorn"></i></div>
+                            <div class="stat-info">
+                                <h4>التسويق الرقمي</h4>
+                                <p>استراتيجيات تسويقية فعالة لزيادة الوصول والتحويل</p>
+                            </div>
+                        </div>
+                        
+                        <div class="stat-item">
+                            <div class="stat-icon"><i class="fa-solid fa-lightbulb"></i></div>
+                            <div class="stat-info">
+                                <h4>تصميم المنتجات</h4>
+                                <p>تصميم منتجات رقمية مبتكرة تلبي احتياجات المستخدمين</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-cta">
+                        <a href="img/Abdulsamed CV.pdf" download class="btn btn-primary"><i class="fa-solid fa-download"></i> تحميل السيرة الذاتية</a>
+                        <a href="#contact" class="btn btn-outline"><i class="fa-solid fa-envelope"></i> تواصل معي</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الخدمات -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="top_section">
+                <h2>خدماتي <span>المقدمة</span></h2>
+            </div>
+
+            <!-- صناديق الخدمة -->
+            <div class="boxs">
+                <div class="box">
+                    <i class="fa-solid fa-pen-ruler"></i>
+                    <h3>تصميم المواقع</h3>
+                    <p>تصميم مواقع ويب احترافية وجذابة مع ضمان تجربة مستخدم مميزة وسهولة في التنقل.</p>
+                    <a href="#QR" class="btn">اقرأ المزيد</a>
+                </div>
+
+                <div class="box">
+                    <i class="fa-solid fa-rocket"></i>
+                    <h3>تطوير الويب</h3>
+                    <p>تطوير مواقع ويب متكاملة باستخدام أحدث التقنيات وأفضل الممارسات البرمجية.</p>
+                    <a href="#vpn" class="btn">اقرأ المزيد</a>
+                </div>
+
+                <div class="box">
+                    <i class="fa-solid fa-code"></i>
+                    <h3>برمجة التطبيقات</h3>
+                    <p>بناء تطبيقات ويب متكاملة وسريعة مع ضمان أعلى معايير الأمان والأداء.</p>
+                    <a href="#QR" class="btn">اقرأ المزيد</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم المشاريع -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <div class="top_section">
+                <h2>استعرض <span>مشاريعي</span></h2>
+            </div>
+
+            <!-- كل مشروع -->
+            <div class="project_box"id="QR">
+                <img src="img/QR.PNG" alt="مشروع 1">
+                <div class="text">
+                    <h4><span>تصميم منتج</span></h4>
+                    <h3><a href="#">تصميم منصة احترافية </a></h3>
+                    <p>"منصة احترافية لإنشاء وإدارة أكواد QR بسهولة ومرونة، تساعدك على مشاركة معلوماتك وروابطك بشكل عصري وسريع عبر الجوال أو الكمبيوتر."</p>
+                    <a href="#about" class="link"><i class="fa-solid fa-arrow-up"></i></a>
+                </div>
+            </div>
+            
+            <div class="project_box project_box_2">
+                <img src="img/shop.png" alt="مشروع 2">
+                <div class="text">
+                    <h4><span>تصميم منتج</span></h4>
+                    <h3><a href="#">تصميم متجر ألكتروني</a></h3>
+                    <p>متجر إلكتروني متكامل يتيح عرض المنتجات مع تفاصيلها وأسعارها، وإمكانية الإضافة إلى السلة والشراء بسهولة سواء من الكمبيوتر أو الهاتف.</p>
+                    <a href="#about" class="link"><i class="fa-solid fa-arrow-up"></i></a>
+                </div>
+            </div>
+            
+            <div class="project_box" id="vpn">
+                <img src="img/VPN.png" alt="مشروع 3">
+                <div class="text">
+                    <h4><span>تصميم منتج</span></h4>
+                    <h3><a href="#">تطوير إضافة VPN</a></h3>
+                    <p>"خدمة VPN آمنة وسهلة الاستخدام على الكمبيوتر والجوال، تتيح لك تصفح الإنترنت بحرية وحماية بياناتك عبر خوادم سريعة وموثوقة.".</p>
+                    <a href="#about" class="link"><i class="fa-solid fa-arrow-up"></i></a>
+                </div>
+            </div>
+            
+            <div class="project_box project_box_2" id="Ai">
+                <img src="img/Ai_tolls.png" alt="مشروع 4">
+                <div class="text">
+                    <h4><span>تصميم منتج</span></h4>
+                    <h3><a href="#">تطوير برنامج ذكاء إصطناعي</a></h3>
+                    <p>"برنامج متكامل يضم أكثر من 3000 أداة ذكاء اصطناعي في مختلف المجالات، لمساعدتك على إنجاز أعمالك بسرعة وكفاءة غير مسبوقة." .</p>
+                    <a href="#about" class="link"><i class="fa-solid fa-arrow-up"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم التواصل -->
+    <section class="contact" id="contact">
+        <div class="top_section">
+            <h2>اتصل <span>بي</span></h2>
+        </div>
+
+        <div class="container">
+            <!-- روابط التواصل الاجتماعي -->
+            <div class="soial_contact">
+                <h2>تابعني</h2>
+                <div class="links">
+                    <a href="mailto:alselwiabdulsamad@gmail.com"><i class="fa-solid fa-envelope"></i> alselwi@gmail.com</a>
+                    <a href="tel:+967774984145"><i class="fa-solid fa-phone"></i> 967774984145</a>
+                    <a href="https://www.facebook.com/abdul.samad.othman.al.selwiy" target="_blank"><i class="fa-brands fa-facebook-f"></i> فيسبوك</a>
+                    <a href="https://x.com/Abdulsamad27664?t=v7QDV0q50z2Xqw_19NAySw&s=09"><i class="fa-brands fa-twitter" target="_blank"></i> تويتر</a>
+                    <a href="https://www.instagram.com/alseleiy?igsh=MTFubHdtcmZ0bmp2cg=="><i class="fa-brands fa-instagram" target="_blank"></i> إنستغرام</a>
+                </div>
+            </div>
+
+            <!-- نموذج الاتصال -->
+            <form action="">
+                <div class="inpts_form">
+                    <input type="text" placeholder="الاسم بالكامل">
+                    <input type="text" placeholder="البريد الإلكتروني">
+                    <input type="text" placeholder="رقم الهاتف">
+                    <input type="text" placeholder="الموضوع">
+                    <textarea rows="10" placeholder="اكتب رسالتك هنا ..."></textarea>
+                </div>
+
+                <button class="btn">إرسال الرسالة</button>
+            </form>
+        </div>
+    </section>
+    
+    <!-- ملف الجافاسكربت -->
+    <script src="main.js"></script>
+    
+    <!-- زر العودة للأعلى -->
+    <div class="scroll-top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </div>
+    
+    <!-- حقوق النشر -->
+    <footer>
+        <div class="container">
+            <p>جميع الحقوق محفوظة &copy; <span id="year"></span> عبدالصمد الصلوي</p>
+        </div>
+    </footer>
+    <!-- ربط ملفات JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
